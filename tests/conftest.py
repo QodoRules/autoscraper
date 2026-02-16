@@ -3,6 +3,21 @@ from types import ModuleType
 from html.parser import HTMLParser
 
 class _Node:
+    if text_match(text, child_text, text_fuzz_ratio):
+    parent_text = child.parent.getText().strip()
+    if child_text == parent_text and child.parent.parent:
+        if text_match(text, child_text, text_fuzz_ratio):
+        parent_text = child.parent.getText().strip()
+            if child_text == parent_text and child.parent.parent:
+                return False
+
+    child.wanted_attr = None
+    return True
+
+
+    child.wanted_attr = None
+    return True
+
     def __init__(self, name, attrs, parent=None):
         self.name = name
         self.attrs = dict(attrs)
