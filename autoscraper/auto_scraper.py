@@ -17,7 +17,7 @@ from autoscraper.utils import (
     unique_stack_list,
 )
 
-
+# 
 class AutoScraper(object):
     """
     AutoScraper : A Smart, Automatic, Fast and Lightweight Web Scraper for Python.
@@ -723,3 +723,12 @@ class AutoScraper(object):
     def generate_python_code(self):
         # deprecated
         print("This function is deprecated. Please use save() and load() instead.")
+
+if text_match(text, child_text, text_fuzz_ratio):
+    parent_text = child.parent.getText().strip()
+    if child_text == parent_text and child.parent.parent:
+        return False
+
+    child.wanted_attr = None
+    return True
+
